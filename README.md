@@ -38,7 +38,7 @@ GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). �
 
 ## 재미로 만든 웹사이트 추가하기
 
-저장소가 따로 있는 웹사이트(`/salary/`, `/lotto/`)는 소개 페이지를 만들지 않고 홈의 `#sites` 칸에서 바로 연결한다.
+저장소가 따로 있는 웹사이트(`/furniture/`, `/salary/`, `/lotto/`)는 소개 페이지를 만들지 않고 홈의 `#sites` 칸에서 바로 연결한다.
 
 1. `assets/<slug>/icon-192.png`를 넣는다.
 2. `index.html`의 `#sites` 안에서 `.app-card` 하나를 복사해 맨 위에 두고 이름, 설명, 주소를 바꾼다.
