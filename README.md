@@ -43,6 +43,12 @@ GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). �
 1. `assets/<slug>/icon-192.png`를 넣는다.
 2. `index.html`의 `#sites` 안에서 `.app-card` 하나를 복사해 맨 위에 두고 이름, 설명, 주소를 바꾼다.
 
+## 방문자 통계
+
+구글 애널리틱스의 엔에스에이치 계정, "엔에스에이치 홈페이지" 속성에서 본다. 측정 ID는 `G-2X3Y22TGQM`.
+홈과 앱 소개 페이지의 `</head>` 바로 위에 태그가, 바닥글에 안내 문구가 있다. `apps/_template/`에도 들어 있어 새 앱 페이지는 따로 넣지 않아도 된다.
+내 PC에서 연 화면(localhost, 파일)은 세지 않는다. `/subway/` 같은 다른 저장소의 사이트는 각자 자기 속성으로 센다.
+
 ## 검색 등록
 
 - 구글 서치콘솔: 속성 추가 → URL 접두어 `https://tngus842655.github.io/` → HTML 태그 방식 → 값을 `index.html`의

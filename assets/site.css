@@ -133,6 +133,8 @@ footer .links a:hover { color:var(--accent); }
 footer dl { display:grid; grid-template-columns:auto 1fr; gap:4px 14px; margin:0 0 12px; }
 footer dt { font-weight:700; color:var(--fg); }
 footer dd { margin:0; }
+footer .privacy { margin-top:6px; }
+footer .privacy a { color:inherit; }
 
 /* ── 모바일 ──────────────────────────────────────────── */
 @media (max-width: 760px) {
