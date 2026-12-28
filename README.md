@@ -1,19 +1,19 @@
 # tngus842655.github.io
 
-GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). 엔에스에이치가 만든 앱들의
-소개 페이지와 검색 등록·광고 인증 파일을 둔다.
+GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). 엔에스에이치가 만든 웹사이트 모음과
+앱 소개 페이지, 검색 등록·광고 인증 파일을 둔다.
 
 ## 구조
 
 | 경로 | 용도 |
 | --- | --- |
-| `index.html` | 홈 — 앱 목록. 검색 등록 인증 메타 태그(주석)도 여기 |
+| `index.html` | 홈 — 위는 웹사이트(`#sites`), 아래는 앱 목록(`#apps`). 검색 등록 인증 메타 태그(주석)도 여기 |
 | `apps/<slug>/index.html` | 앱별 소개 페이지 (`apps/moneygame/` 등) |
 | `apps/_template/` | 새 앱 소개 페이지 틀 (noindex, 링크 안 걸림) |
 | `assets/site.css` | 공용 스타일. 색·간격은 여기서만 바꾼다 |
 | `assets/site.js` | 공용 스크립트. PC에서 앱인토스(`intoss://`) 링크를 누르면 여는 대신 "휴대폰의 토스 앱에서 열려요" 안내 토스트를 띄운다. 휴대폰에서는 관여하지 않는다 |
 | `assets/<slug>/` | 앱별 자산: `icon-192.png`, `feature-graphic.png`(1024×500), `screen-*.jpg`(540 너비) |
-| `assets/brand/` | 사이트 공용 브랜드 자산. `logo-96/192/512.png`(NSH 로고, 투명 배경: 헤더 마크·파비콘·조직 로고), `apple-touch-icon-180.png`(흰 배경, iOS 홈 화면용). 원본 PNG는 `C:/Workspace/brand/site/` |
+| `assets/brand/` | 사이트 공용 브랜드 자산. `logo-96/192/512.png`(NSH 로고, 투명 배경: 헤더 마크·파비콘·조직 로고), `apple-touch-icon-180.png`(흰 배경, iOS 홈 화면용), `og.jpg`(홈 공유 그림 1200×630. 찍는 화면은 저장소에 안 올라가는 `originals/og.html`). 원본 PNG는 `C:/Workspace/brand/site/` |
 | `assets/icons/` | 플랫폼 공식 아이콘: `google-play.svg`(Google Play 삼각형), `toss.png`(토스 심볼, static.toss.im 원본), `youtube.svg`(유튜브 아이콘, 헤더의 채널 버튼). 버튼 안에서 `<img class="ic">`로 쓴다 |
 | `app-ads.txt` | AdMob 판매자 인증. Play 콘솔 스토어 등록정보의 **개발자 웹사이트**가 루트 주소여야 AdMob이 읽는다. 앱이 늘어도 파일은 하나 |
 | `robots.txt` / `sitemap.xml` | 검색 엔진용. 페이지를 추가하면 sitemap에 URL을 넣는다 |
@@ -36,9 +36,9 @@ GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). �
 각 앱 저장소의 정책 페이지(개인정보처리방침·환불 안내)는 그 앱의 프로젝트 Pages에 그대로 두고
 여기서는 링크만 건다 — 스토어 등록정보에 적어 둔 주소가 바뀌지 않게.
 
-## 재미로 만든 웹사이트 추가하기
+## 웹사이트 추가하기
 
-저장소가 따로 있는 웹사이트(`/furniture/`, `/salary/`, `/lotto/`)는 소개 페이지를 만들지 않고 홈의 `#sites` 칸에서 바로 연결한다.
+저장소가 따로 있는 웹사이트(`/subway/`, `/furniture/`, `/salary/`, `/lotto/`)는 소개 페이지를 만들지 않고 홈의 `#sites` 칸에서 바로 연결한다.
 
 1. `assets/<slug>/icon-192.png`를 넣는다.
 2. `index.html`의 `#sites` 안에서 `.app-card` 하나를 복사해 맨 위에 두고 이름, 설명, 주소를 바꾼다.
