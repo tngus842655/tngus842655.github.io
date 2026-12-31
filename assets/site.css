@@ -114,6 +114,8 @@ section p.sub { margin:0 0 22px; color:var(--muted); }
 .featured h3 a:hover { color:var(--accent); }
 .featured h3 .tag { font-size:13px; font-weight:700; }
 .featured p { margin:0 0 12px; color:var(--muted); font-size:15px; }
+.ended-link { display:inline-block; margin-top:12px; padding:8px 0; font-size:14px; color:var(--muted); text-underline-offset:3px; }
+.ended-link:hover { color:var(--accent); }
 .apps { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; }
 @media (min-width: 640px) { #sites .apps { grid-template-columns:repeat(2, 1fr); } } /* 첫 화면의 웹사이트는 두 칸씩 크게 */
 .app-card { display:flex; flex-direction:column; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:var(--shadow); }

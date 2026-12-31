@@ -9,6 +9,7 @@ GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). �
 | --- | --- |
 | `index.html` | 홈 — 위는 웹사이트(`#sites`), 아래는 앱 목록(`#apps`). 검색 등록 인증 메타 태그(주석)도 여기 |
 | `apps/<slug>/index.html` | 앱별 소개 페이지 (`apps/moneygame/` 등) |
+| `apps/ended/` | 서비스 중단된 앱 모음. 홈의 앱 목록 맨 아래 텍스트 링크로 들어간다 |
 | `apps/_template/` | 새 앱 소개 페이지 틀 (noindex, 링크 안 걸림) |
 | `assets/site.css` | 공용 스타일. 색·간격은 여기서만 바꾼다 |
 | `assets/site.js` | 공용 스크립트. PC에서 앱인토스(`intoss://`) 링크를 누르면 여는 대신 "휴대폰의 토스 앱에서 열려요" 안내 토스트를 띄운다. 휴대폰에서는 관여하지 않는다 |
@@ -35,6 +36,12 @@ GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). �
 
 각 앱 저장소의 정책 페이지(개인정보처리방침·환불 안내)는 그 앱의 프로젝트 Pages에 그대로 두고
 여기서는 링크만 건다 — 스토어 등록정보에 적어 둔 주소가 바뀌지 않게.
+
+## 앱 서비스를 중단할 때
+
+1. 홈 앱 목록의 카드를 `apps/ended/index.html` 맨 위로 옮기고 경로를 고친다. 홈 바닥글의 앱 링크도 지운다.
+2. 표시는 `<span class="tag ended">· 서비스 중단</span>`으로, 설치 버튼은 `<a>` 대신 `<span class="btn … off" role="link" aria-disabled="true">`로 바꾼다.
+3. 소개 페이지(`apps/<slug>/`)는 남겨 두고 설치 버튼과 설치를 권하는 문구만 고친다. `apps/newworld/`가 예시다.
 
 ## 웹사이트 추가하기
 
