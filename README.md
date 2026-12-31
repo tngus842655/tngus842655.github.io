@@ -41,7 +41,7 @@ GitHub 사용자 사이트(루트 도메인 `https://tngus842655.github.io/`). �
 
 1. 홈 앱 목록의 카드를 `apps/ended/index.html` 맨 위로 옮기고 경로를 고친다. 홈 바닥글의 앱 링크도 지운다.
 2. 표시는 `<span class="tag ended">· 서비스 중단</span>`으로, 설치 버튼은 `<a>` 대신 `<span class="btn … off" role="link" aria-disabled="true">`로 바꾼다.
-3. 소개 페이지(`apps/<slug>/`)는 남겨 두고 설치 버튼과 설치를 권하는 문구만 고친다. `apps/newworld/`가 예시다.
+3. 소개 페이지(`apps/<slug>/`)는 남겨 두고 설치 버튼과 설치를 권하는 문구만 고친다. "다른 앱" 메뉴는 `../ended/`로 잇는다. `apps/newworld/`가 예시다.
 
 ## 웹사이트 추가하기
 
